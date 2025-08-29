@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#6A1B09</color>
+    <color name="primary_dark">#4A1306</color>
+    <color name="primary_light">#8A2B19</color>
+    <color name="accent">#FF5722</color>
+    <color name="saffron">#FFA726</color>
+    <color name="saffron_dark">#FB8C00</color>
+    <color name="maroon">#6A1B09</color>
+    <color name="ashram_background">#FFF8E1</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="bottom_nav_unselected">#9E9E9E</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

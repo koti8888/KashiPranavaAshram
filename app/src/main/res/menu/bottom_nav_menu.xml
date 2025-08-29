@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:title="Home"
+        android:icon="@drawable/ic_home" />
+    <item
+        android:id="@+id/nav_accommodation"
+        android:title="Accommodation"
+        android:icon="@drawable/ic_bed" />
+    <item
+        android:id="@+id/nav_sevas"
+        android:title="Sevas"
+        android:icon="@drawable/ic_puja" />
+    <item
+        android:id="@+id/nav_donations"
+        android:title="Donations"
+        android:icon="@drawable/ic_donation" />
+    <item
+        android:id="@+id/nav_admin"
+        android:title="Admin"
+        android:icon="@drawable/ic_admin" />
+</menu>
+
